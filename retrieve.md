@@ -6,5 +6,21 @@ Retrieve data from the database, storing it in local memory.
 
 **Example**:
 ```js
-ldb.retrieve(); // Now you can edit the database in local memory, just like before calling the `store` function
+/*
+dbs.lbel:
+id
+user
+age
+employed
+
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
 ```
