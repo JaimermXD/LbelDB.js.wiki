@@ -8,9 +8,13 @@ Add a new column or columns to local memory.
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
-ldb.addC("email"); // Add "email" column
+const ldb = require("lbeldb");
 
-ldb.addC(["email", "password"]); // Add "email" and "password" columns.
+ldb.init();
+ldb.create(["user", "age", "employed"]);
+
+ldb.addR(["Jaime", 28, false]); // Row (0): [10001, "Jaime", 28, false]
+ldb.addC("email"); // Labels: ["id", "user", "age", "employed", "email"], Row 0: [10001, "Jaime", 28, false, ""]
 ```
