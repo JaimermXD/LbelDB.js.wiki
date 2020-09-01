@@ -10,7 +10,7 @@ Add a new column or columns to local memory.
 
 **Examples**:
 ```js
-ldb.addC("email"); // Create "email" column
+ldb.addC("email"); // Add "email" column
 
-ldb.addC(["email", "password"]); // Create "email" and "password" columns.
+ldb.addC(["email", "password"]); // Add "email" and "password" columns.
 ```
