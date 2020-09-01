@@ -13,9 +13,9 @@ Delete the column or columns at the specified index or indices from local memory
 const ldb = require("lbeldb");
 
 ldb.init();
-ldb.create(["user", "age", "employed"]);
+ldb.create(["user", "age", "employed"]); // Labels: ["id", "user", "age", "employed"]
 
-ldb.addR(["Jaime", 28, false]); // Row (0): [10001, "Jaime", 28, false]
+ldb.addR(["Jaime", 28, false]); // Rows: [ [10001, "Jaime", 28, false] ]
 
-ldb.clearC([1, 2]); // Labels: ["id", "user"], Row 0: [10001, "Jaime"]
+ldb.clearC([1, 2]); // Labels: ["id", "user"], Rows: [ [10001, "Jaime"] ]
 ```
