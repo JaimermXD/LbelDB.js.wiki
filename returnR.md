@@ -8,9 +8,25 @@ Return certain row or rows from local memory.
 
 **Returns**: `Array` or `Array[]` - Row or rows data.
 
-**Examples**:
+**Example**:
 ```js
-console.log(ldb.returnR(0)); // [2, 3, 5, 7, 11, 13, 17]
+/*
+dbs.lbel:
+id
+user
+age
+employed
 
-console.log(ldb.returnR([0, 4])); // [ [2, 3, 5, 7, 11, 13, 17], [0, 1, 1, 2, 3, 5, 8] ]
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
+
+console.log(ldb.returnR(0)); // Output: ["10001", "Jaime", "28" "false"]
 ```
