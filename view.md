@@ -6,5 +6,29 @@ Display the data from local memory in the form of a table.
 
 **Example**:
 ```js
-ldb.view(); // Make sure to call `retrieve` beforehand if you have previously stored the data!
+/*
+dbs.lbel:
+id
+user
+age
+employed
+
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
+
+ldb.view(); // Output below
 ```
+
+**Output**:
+
+| (index) | id | user | age | employed |
+|:-:|:-:|:-:|:-:|:-:|
+| 0 | "10001" | "Jaime" | "28" | "false" |
