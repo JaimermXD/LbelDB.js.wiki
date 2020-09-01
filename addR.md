@@ -8,7 +8,7 @@ Add a new row to local memory. Missing array elements will default to an empty s
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
 const ldb = require("lbeldb");
 
