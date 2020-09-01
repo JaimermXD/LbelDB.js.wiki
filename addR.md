@@ -10,7 +10,12 @@ Add a new row to local memory. Missing array elements will default to an empty s
 
 **Examples**:
 ```js
-ldb.addR(["Jaime", "Redondo", "Gras"]); // Add row with values "Jaime", "Redondo" and "Gras"
+const ldb = require("lbeldb");
 
-ldb.addR(["Jaime"]); // Add row with values "Jaime", "" and "" (two values were missing)
+ldb.init();
+ldb.create(["user", "age", "employed"]);
+
+ldb.addR(["Jaime", 28, false]); // Row: [10001, "Jaime", 28, false]
+ldb.addR(["Matt", 13, false]); // Row: [10002, "Matt", 13, false]
+ldb.addR(["Natasha", 45, true]); // Row: [10003, "Natasha", 45, true]
 ```
