@@ -10,9 +10,25 @@ Update a single item of certain row in local memory.
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
-ldb.updateRi(2, 0, "Rick"); // Change the item at index 0 in the row at index 2 to "Rick"
+/*
+dbs.lbel:
+id
+user
+age
+employed
 
-ldb.updateRi(2, 1, "Rick"); // Change the item at index 1 in the row at index 2 to "Astley"
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
+
+ldb.updateRi(0, 2, true); // Rows: [ ["10001", "Jaime", "28", true] ]
 ```
