@@ -1,4 +1,4 @@
-## clearAll
+## `clearAll()`
 
 Clear everything from local memory.
 
