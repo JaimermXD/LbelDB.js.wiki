@@ -8,7 +8,7 @@ Delete the row or rows at the specified index or indices from local memory.
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
 const ldb = require("lbeldb");
 
