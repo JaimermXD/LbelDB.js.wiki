@@ -9,9 +9,25 @@ Update certain row in local memory. Missing array elements will default to an em
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
-ldb.updateR(0, ["hello", "there", "general", "kenobi"]); // Now the row at index 0 has the values "hello", "there", "general" and "kenobi"
+/*
+dbs.lbel:
+id
+user
+age
+employed
 
-ldb.updateR(0, ["hello", "there", "general"]); // But now it has the values "hello", "there", "general" and "" (one value was missing)
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
+
+ldb.updateR(0, ["Marta", 60, false]); // Rows: [ [10001, "Marta", 60, false] ]
 ```
