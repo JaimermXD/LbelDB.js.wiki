@@ -1,6 +1,7 @@
 ### General:
 
 * [Home](https://github.com/JaimermXD/LbelDB.js/wiki)
+* [Functionality](https://github.com/JaimermXD/LbelDB.js/wiki/Functionality)
 * [Changelog](https://github.com/JaimermXD/LbelDB.js/wiki/Changelog)
 
 ### Functions:
