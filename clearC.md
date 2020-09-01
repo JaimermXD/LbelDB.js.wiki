@@ -10,7 +10,12 @@ Delete the column or columns at the specified index or indices from local memory
 
 **Examples**:
 ```js
-ldb.clearC(0); // Delete column at index 0
+const ldb = require("lbeldb");
 
-ldb.clearC([0, 1, 4]); // Delete columns at indices 0, 1 and 4
+ldb.init();
+ldb.create(["user", "age", "employed"]);
+
+ldb.addR(["Jaime", 28, false]); // Row (0): [10001, "Jaime", 28, false]
+
+ldb.clearC([1, 2]); // Labels: ["id", "user"], Row 0: [10001, "Jaime"]
 ```
