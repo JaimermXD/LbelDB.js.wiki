@@ -6,5 +6,7 @@ Create the required files. Should be run for initialization.
 
 **Example**:
 ```js
+const ldb = require("lbeldb");
+
 ldb.init(); // Create "dbs.lbel" and "dat.lbel" files
 ```
