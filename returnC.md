@@ -8,9 +8,25 @@ Return certain column or columns from local memory.
 
 **Returns**: `Array` or `Array[]` - Column or columns data.
 
-**Examples**:
+**Example**:
 ```js
-console.log(ldb.returnC(1)); // ["label1", 1, 2]
+/*
+dbs.lbel:
+id
+user
+age
+employed
 
-console.log(ldb.returnC([1, 2, 3])); // [ ["label1", 1, 4], ["label2", 2, 5], ["label3", 3, 6] ]
+dat.lbel:
+10001
+Jaime
+28
+false
+*/
+
+const ldb = require("lbeldb");
+
+ldb.retrieve(); // Labels: ["id", "user", "age", "employed"], Rows: [ ["10001", "Jaime", "28", "false"] ]
+
+console.log(ldb.returnC([0, 1, 2])); // Output: [ ["id", "10001" ], [ "user", "Jaime" ], [ "age", "28"] ]
 ```
