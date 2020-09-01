@@ -10,7 +10,14 @@ Delete the row or rows at the specified index or indices from local memory.
 
 **Examples**:
 ```js
-ldb.clearR(3); // Delete row at index 3
+const ldb = require("lbeldb");
 
-ldb.clearR([2, 5]); // Delete rows at indices 2 and 5
+ldb.init();
+ldb.create(["user", "age", "employed"]);
+
+ldb.addR(["Jaime", 28, false]);
+ldb.addR(["Matt", 13, false]);
+ldb.addR(["Natasha", 45, true]);
+
+ldb.clearR(1); // Rows: [ [10001, "Jaime", 28, false], [10002, "Natasha", 45, true] ]
 ```
