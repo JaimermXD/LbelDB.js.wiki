@@ -1,6 +1,6 @@
 ## `create(label)`
 
-Create a label or labels in local memory. To be called along with `init()`.
+Create a label or labels in local memory. To be called along with `init`.
 
 | Parameter | Type | Optional | Default | Description |
 |:-:|:-:|:-:|:-:|:-:|
@@ -8,9 +8,10 @@ Create a label or labels in local memory. To be called along with `init()`.
 
 **Returns**: `void`
 
-**Examples**:
+**Example**:
 ```js
-ldb.create("name"); // Create "name" label
+const ldb = require("lbeldb");
 
-ldb.create(["name", "age", "likes pizza"]); // Create "name", "age" and "likes pizza" labels. (Is the last one really necessary?)
+ldb.init();
+ldb.create(["user", "age", "employed"]); // Labels: ["id", "user", "age", "employed"]
 ```
