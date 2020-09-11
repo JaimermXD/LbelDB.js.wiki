@@ -4,7 +4,7 @@ Delete the column or columns at the specified index or indices from local memory
 
 | Parameter | Type | Optional | Default | Description |
 |:-:|:-:|:-:|:-:|:-:|
-| inx | `number` or `number[]` | ❌ | _none_ | Index or indices of the column or columns to delete. |
+| inx | `number` or `number[]` or `string` or `string[]` | ❌ | _none_ | Index or indices or label or labels of the column or columns to delete. |
 
 **Returns**: `void`
 
