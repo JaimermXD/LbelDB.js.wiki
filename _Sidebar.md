@@ -18,6 +18,7 @@
 * [view](https://github.com/JaimermXD/LbelDB.js/wiki/view)
 * [returnC](https://github.com/JaimermXD/LbelDB.js/wiki/returnC)
 * [returnR](https://github.com/JaimermXD/LbelDB.js/wiki/returnR)
+* [updateC](https://github.com/JaimermXD/LbelDB.js/wiki/updateC)
 * [updateR](https://github.com/JaimermXD/LbelDB.js/wiki/updateR)
 * [updateRi](https://github.com/JaimermXD/LbelDB.js/wiki/updateRi)
 * [sortC](https://github.com/JaimermXD/LbelDB.js/wiki/sortC)
