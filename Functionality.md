@@ -14,6 +14,10 @@ After calling `init`, you should call `create` in order to create the labels. An
 
 Columns can be created with the `addC` function. You only have to provide a label name when creating them, since each existing row is appended an empty string.
 
+## Updating columns
+
+Columns can be updated with the `updateC` function.
+
 ## Sorting out columns
 
 You can sort out a column with the `sortC` function, which uses a natural sort algorithm.
