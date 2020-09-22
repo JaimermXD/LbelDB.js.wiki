@@ -1,3 +1,11 @@
+### v0.3.0
+
+#### _Sept. 14, 2020_ - [Code](https://github.com/JaimermXD/LbelDB.js/tree/0.3.0)
+
+* Now data are always displayed as a string
+* Changed how arrays are displayed (added a space after each comma)
+* Fixed how objects are displayed. No more `[object Object]`s
+
 ### v0.2.0
 
 #### _Sept. 10, 2020_ - [Code](https://github.com/JaimermXD/LbelDB.js/tree/0.2.0)
